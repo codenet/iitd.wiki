@@ -2,6 +2,11 @@
 
 Resources for setting up webpage/email clients/other software/etc: https://csc.iitd.ac.in/
 
+## Accessing IITD internal website from outside campus
+You need to setup VPN for this
+* [Instructions to setup VPN (slides in pdf)](assets/COL106VPN.pdf)
+> Note: Faculty members can request and approve their own VPN requests from [ldap link](https://ldap1.iitd.ac.in/usermanage/services.php).
+
 ## Setting up proxy on computer 
 (Copied from https://compiler.ai/dev/proxy.html)
 
@@ -26,4 +31,5 @@ Resources for setting up webpage/email clients/other software/etc: https://csc.i
 
 ## Mailing lists
 Faculty forum https://lists.iitd.ac.in/cgi-bin/mailman/listinfo/faculty_forum
+* Informal chat among faculty members
 
