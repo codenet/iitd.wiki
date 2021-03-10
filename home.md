@@ -2,9 +2,9 @@
 
 Less known but broadly useful resources.
 
-* [General](general.md)
-    * [Computing](computing.md)
-    * [Teaching](teaching.md)
-    * [Housing](housing.md)
+* [General](general)
+    * [Computing](computing)
+    * [Teaching](teaching)
+    * [Housing](housing)
 * Department specific
-    * [CSE](cse.md)
+    * [CSE](cse)
